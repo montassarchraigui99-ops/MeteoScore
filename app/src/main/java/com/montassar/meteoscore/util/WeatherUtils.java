@@ -1,10 +1,10 @@
-package com.montassar.sortie.util;
+package com.montassar.meteoscore.util;
 
 import android.content.Context;
 
 import androidx.core.content.ContextCompat;
 
-import com.montassar.sortie.R;
+import com.montassar.meteoscore.R;
 
 import java.text.ParseException;
 import java.text.SimpleDateFormat;

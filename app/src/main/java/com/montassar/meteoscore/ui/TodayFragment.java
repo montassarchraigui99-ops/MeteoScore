@@ -1,4 +1,4 @@
-package com.montassar.sortie.ui;
+package com.montassar.meteoscore.ui;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -14,13 +14,13 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
-import com.montassar.sortie.MainActivity;
-import com.montassar.sortie.R;
-import com.montassar.sortie.data.CurrentConditions;
-import com.montassar.sortie.data.DayForecast;
-import com.montassar.sortie.data.WeatherBundle;
-import com.montassar.sortie.util.ScoreEngine;
-import com.montassar.sortie.util.WeatherUtils;
+import com.montassar.meteoscore.MainActivity;
+import com.montassar.meteoscore.R;
+import com.montassar.meteoscore.data.CurrentConditions;
+import com.montassar.meteoscore.data.DayForecast;
+import com.montassar.meteoscore.data.WeatherBundle;
+import com.montassar.meteoscore.util.ScoreEngine;
+import com.montassar.meteoscore.util.WeatherUtils;
 
 /** Today tab: current conditions and a recommendation for each activity. */
 public class TodayFragment extends Fragment {

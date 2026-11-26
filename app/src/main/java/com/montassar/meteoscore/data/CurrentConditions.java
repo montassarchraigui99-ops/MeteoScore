@@ -1,4 +1,4 @@
-package com.montassar.sortie.data;
+package com.montassar.meteoscore.data;
 
 import java.io.Serializable;
 

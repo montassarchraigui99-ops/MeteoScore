@@ -1,10 +1,10 @@
-package com.montassar.sortie.util;
+package com.montassar.meteoscore.util;
 
 import android.content.Context;
 import android.content.SharedPreferences;
 
-import com.montassar.sortie.data.JournalEntry;
-import com.montassar.sortie.data.Place;
+import com.montassar.meteoscore.data.JournalEntry;
+import com.montassar.meteoscore.data.Place;
 
 import org.json.JSONArray;
 import org.json.JSONException;
@@ -16,7 +16,7 @@ import java.util.List;
 /** Local persistence for the selected city, favorites and the outing journal. */
 public class PreferencesManager {
 
-    private static final String PREFS_NAME = "sortie_preferences";
+    private static final String PREFS_NAME = "meteoscore_preferences";
     private static final String KEY_PLACE = "selected_place";
     private static final String KEY_FAVORITES = "favorites";
     private static final String KEY_JOURNAL = "journal";

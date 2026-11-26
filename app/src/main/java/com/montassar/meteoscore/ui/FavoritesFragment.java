@@ -1,4 +1,4 @@
-package com.montassar.sortie.ui;
+package com.montassar.meteoscore.ui;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -14,10 +14,10 @@ import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.montassar.sortie.MainActivity;
-import com.montassar.sortie.R;
-import com.montassar.sortie.data.Place;
-import com.montassar.sortie.util.PreferencesManager;
+import com.montassar.meteoscore.MainActivity;
+import com.montassar.meteoscore.R;
+import com.montassar.meteoscore.data.Place;
+import com.montassar.meteoscore.util.PreferencesManager;
 
 /** Favorites tab: locally saved cities that can be opened or removed. */
 public class FavoritesFragment extends Fragment {

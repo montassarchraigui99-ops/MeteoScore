@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.montassar.sortie'
+    namespace 'com.montassar.meteoscore'
     compileSdk 36
 
     defaultConfig {
-        applicationId "com.montassar.sortie"
+        applicationId "com.montassar.meteoscore"
         minSdk 24
         targetSdk 36
         versionCode 1

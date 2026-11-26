@@ -1,4 +1,4 @@
-package com.montassar.sortie.ui;
+package com.montassar.meteoscore.ui;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -15,11 +15,11 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.google.android.material.appbar.MaterialToolbar;
-import com.montassar.sortie.MainActivity;
-import com.montassar.sortie.R;
-import com.montassar.sortie.data.ApiCallback;
-import com.montassar.sortie.data.Place;
-import com.montassar.sortie.data.WeatherRepository;
+import com.montassar.meteoscore.MainActivity;
+import com.montassar.meteoscore.R;
+import com.montassar.meteoscore.data.ApiCallback;
+import com.montassar.meteoscore.data.Place;
+import com.montassar.meteoscore.data.WeatherRepository;
 
 import java.util.List;
 

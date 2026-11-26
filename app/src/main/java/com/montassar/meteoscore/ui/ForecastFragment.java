@@ -1,4 +1,4 @@
-package com.montassar.sortie.ui;
+package com.montassar.meteoscore.ui;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -14,9 +14,9 @@ import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.montassar.sortie.R;
-import com.montassar.sortie.data.WeatherBundle;
-import com.montassar.sortie.util.ScoreEngine;
+import com.montassar.meteoscore.R;
+import com.montassar.meteoscore.data.WeatherBundle;
+import com.montassar.meteoscore.util.ScoreEngine;
 
 /** Seven-day forecast tab with a highlighted best day. */
 public class ForecastFragment extends Fragment {

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Sortie</string>
-    <string name="app_tagline">Planificateur d\'activités outdoor</string>
+    <string name="app_name">MeteoScore</string>
+    <string name="app_tagline">Score météo et qualité de l\'air pour vos sorties</string>
 
     <!-- Navigation -->
     <string name="tab_today">Aujourd\'hui</string>

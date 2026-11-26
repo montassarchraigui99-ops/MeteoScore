@@ -1,4 +1,4 @@
-package com.montassar.sortie;
+package com.montassar.meteoscore;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -13,16 +13,16 @@ import androidx.fragment.app.FragmentTransaction;
 
 import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
-import com.montassar.sortie.data.ApiCallback;
-import com.montassar.sortie.data.Place;
-import com.montassar.sortie.data.WeatherBundle;
-import com.montassar.sortie.data.WeatherRepository;
-import com.montassar.sortie.ui.CitySearchActivity;
-import com.montassar.sortie.ui.FavoritesFragment;
-import com.montassar.sortie.ui.ForecastFragment;
-import com.montassar.sortie.ui.JournalActivity;
-import com.montassar.sortie.ui.TodayFragment;
-import com.montassar.sortie.util.PreferencesManager;
+import com.montassar.meteoscore.data.ApiCallback;
+import com.montassar.meteoscore.data.Place;
+import com.montassar.meteoscore.data.WeatherBundle;
+import com.montassar.meteoscore.data.WeatherRepository;
+import com.montassar.meteoscore.ui.CitySearchActivity;
+import com.montassar.meteoscore.ui.FavoritesFragment;
+import com.montassar.meteoscore.ui.ForecastFragment;
+import com.montassar.meteoscore.ui.JournalActivity;
+import com.montassar.meteoscore.ui.TodayFragment;
+import com.montassar.meteoscore.util.PreferencesManager;
 
 import java.util.Arrays;
 

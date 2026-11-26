@@ -1,4 +1,4 @@
-package com.montassar.sortie.ui;
+package com.montassar.meteoscore.ui;
 
 import android.os.Bundle;
 import android.view.MenuItem;
@@ -10,8 +10,8 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.google.android.material.appbar.MaterialToolbar;
-import com.montassar.sortie.R;
-import com.montassar.sortie.util.PreferencesManager;
+import com.montassar.meteoscore.R;
+import com.montassar.meteoscore.util.PreferencesManager;
 
 /** Local journal of planned outings. */
 public class JournalActivity extends AppCompatActivity {

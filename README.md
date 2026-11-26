@@ -1,14 +1,14 @@
-# Sortie — planificateur d'activités outdoor
+# MeteoScore — planificateur d'activités outdoor
 
 Application mobile Android (Java + XML) qui aide à choisir le meilleur moment pour
 pratiquer une activité en plein air. Pour chaque ville et pour les 7 prochains jours,
-**Sortie** combine la météo et la qualité de l'air afin de produire un score simple
+**MeteoScore** combine la météo et la qualité de l'air afin de produire un score simple
 pour trois activités : course à pied, randonnée et pique-nique.
 
 ## Problème traité
 
 On consulte souvent la météo avant une sortie, mais les prévisions seules ne disent
-pas si l'air sera agréable à respirer, ni quelle activité convient le mieux. Sortie
+pas si l'air sera agréable à respirer, ni quelle activité convient le mieux. MeteoScore
 centralise ces informations et donne une recommandation lisible en un coup d'œil.
 
 ## Fonctionnalités
@@ -49,7 +49,7 @@ L'APK se trouve dans `app/build/outputs/apk/debug/app-debug.apk`.
 ## Organisation du code
 
 ```
-app/src/main/java/com/montassar/sortie/
+app/src/main/java/com/montassar/meteoscore/
 ├── data/        modèle de données et accès réseau API
 ├── ui/          activités, fragments et adaptateurs RecyclerView
 ├── util/        moteur de score, préférences, utilitaires météo
@@ -67,6 +67,6 @@ app/src/main/java/com/montassar/sortie/
 
 ## Livrables
 
-- Dépôt GitHub : https://github.com/montassarchraigui99-ops/Sortie
-- APK fonctionnel (release v1.0) : https://github.com/montassarchraigui99-ops/Sortie/releases/download/v1.0/app-debug.apk
+- Dépôt GitHub : https://github.com/montassarchraigui99-ops/MeteoScore
+- APK fonctionnel (release v1.1) : https://github.com/montassarchraigui99-ops/MeteoScore/releases/download/v1.1/app-debug.apk
 - Tests : `./gradlew testDebugUnitTest` (5 tests unitaires, tous verts)

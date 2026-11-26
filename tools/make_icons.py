@@ -1,4 +1,4 @@
-"""Generate simple launcher icons for the Sortie app (no external image assets needed)."""
+"""Generate simple launcher icons for the MeteoScore app (no external image assets needed)."""
 from pathlib import Path
 from PIL import Image, ImageDraw
 

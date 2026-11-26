@@ -1,6 +1,6 @@
-package com.montassar.sortie.util;
+package com.montassar.meteoscore.util;
 
-import com.montassar.sortie.data.DayForecast;
+import com.montassar.meteoscore.data.DayForecast;
 
 import org.junit.Test;
 

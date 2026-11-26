@@ -1,4 +1,4 @@
-package com.montassar.sortie.data;
+package com.montassar.meteoscore.data;
 
 import android.os.Handler;
 import android.os.Looper;
@@ -24,7 +24,7 @@ public final class ApiClient {
     }
 
     private static final int TIMEOUT_MS = 15_000;
-    private static final String USER_AGENT = "SortieAndroid/1.0 (Android student project)";
+    private static final String USER_AGENT = "MeteoScoreAndroid/1.0 (Android student project)";
     private static final ExecutorService EXECUTOR = Executors.newFixedThreadPool(4);
     private static final Handler MAIN_HANDLER = new Handler(Looper.getMainLooper());
 

@@ -1,4 +1,4 @@
-package com.montassar.sortie.data;
+package com.montassar.meteoscore.data;
 
 import android.content.Context;
 import android.net.ConnectivityManager;

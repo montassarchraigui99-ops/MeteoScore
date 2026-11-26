@@ -1,4 +1,4 @@
-package com.montassar.sortie.ui;
+package com.montassar.meteoscore.ui;
 
 import android.view.LayoutInflater;
 import android.view.View;
@@ -9,8 +9,8 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.montassar.sortie.R;
-import com.montassar.sortie.data.Place;
+import com.montassar.meteoscore.R;
+import com.montassar.meteoscore.data.Place;
 
 import java.util.ArrayList;
 import java.util.List;

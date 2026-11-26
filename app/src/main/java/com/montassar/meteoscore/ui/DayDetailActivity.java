@@ -1,4 +1,4 @@
-package com.montassar.sortie.ui;
+package com.montassar.meteoscore.ui;
 
 import android.os.Bundle;
 import android.view.MenuItem;
@@ -11,13 +11,13 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.material.appbar.MaterialToolbar;
-import com.montassar.sortie.R;
-import com.montassar.sortie.data.DayForecast;
-import com.montassar.sortie.data.JournalEntry;
-import com.montassar.sortie.data.Place;
-import com.montassar.sortie.util.PreferencesManager;
-import com.montassar.sortie.util.ScoreEngine;
-import com.montassar.sortie.util.WeatherUtils;
+import com.montassar.meteoscore.R;
+import com.montassar.meteoscore.data.DayForecast;
+import com.montassar.meteoscore.data.JournalEntry;
+import com.montassar.meteoscore.data.Place;
+import com.montassar.meteoscore.util.PreferencesManager;
+import com.montassar.meteoscore.util.ScoreEngine;
+import com.montassar.meteoscore.util.WeatherUtils;
 
 /** Detail screen for one day, with activity comparison and journal actions. */
 public class DayDetailActivity extends AppCompatActivity {

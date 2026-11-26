@@ -1,6 +1,6 @@
-package com.montassar.sortie.util;
+package com.montassar.meteoscore.util;
 
-import com.montassar.sortie.data.DayForecast;
+import com.montassar.meteoscore.data.DayForecast;
 
 /** Converts weather and air-quality values into a simple 0-100 recommendation score. */
 public final class ScoreEngine {

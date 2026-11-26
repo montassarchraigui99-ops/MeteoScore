@@ -1,4 +1,4 @@
-package com.montassar.sortie.data;
+package com.montassar.meteoscore.data;
 
 import org.json.JSONException;
 import org.json.JSONObject;
