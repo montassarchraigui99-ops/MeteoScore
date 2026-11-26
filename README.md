@@ -69,4 +69,5 @@ app/src/main/java/com/montassar/meteoscore/
 
 - Dépôt GitHub : https://github.com/montassarchraigui99-ops/MeteoScore
 - APK fonctionnel (release v1.1) : https://github.com/montassarchraigui99-ops/MeteoScore/releases/download/v1.1/app-debug.apk
+- Cahier des charges complet : [Cahier_des_charges.md](Cahier_des_charges.md)
 - Tests : `./gradlew testDebugUnitTest` (5 tests unitaires, tous verts)
