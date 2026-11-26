@@ -64,3 +64,9 @@ app/src/main/java/com/montassar/sortie/
 | GitHub avec commits réguliers (2 pts) | Historique de commits par étape fonctionnelle |
 | API externe (2 pts) | 3 endpoints Open-Meteo consommés |
 | Originalité et pertinence (3 pts) | Score combinant météo + qualité de l'air pour plusieurs activités |
+
+## Livrables
+
+- Dépôt GitHub : https://github.com/montassarchraigui99-ops/Sortie
+- APK fonctionnel (release v1.0) : https://github.com/montassarchraigui99-ops/Sortie/releases/download/v1.0/app-debug.apk
+- Tests : `./gradlew testDebugUnitTest` (5 tests unitaires, tous verts)
