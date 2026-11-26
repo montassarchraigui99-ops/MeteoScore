@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sortie</string>
+    <string name="app_tagline">Planificateur d\'activités outdoor</string>
+
+    <!-- Navigation -->
+    <string name="tab_today">Aujourd\'hui</string>
+    <string name="tab_forecast">Prévisions</string>
+    <string name="tab_favorites">Favoris</string>
+    <string name="action_search">Chercher une ville</string>
+    <string name="action_journal">Journal</string>
+    <string name="action_refresh">Actualiser</string>
+
+    <!-- Today -->
+    <string name="current_conditions">Conditions actuelles</string>
+    <string name="today_recommendations">Activités recommandées aujourd\'hui</string>
+    <string name="best_day">Meilleur jour de la semaine : %1$s</string>
+    <string name="best_day_badge">Meilleur jour</string>
+    <string name="change_city">Changer de ville</string>
+    <string name="air_quality">Qualité de l\'air</string>
+    <string name="humidity">Humidité</string>
+    <string name="wind">Vent</string>
+    <string name="humidity_value">%1$d %%</string>
+    <string name="wind_value">%1$d km/h</string>
+    <string name="score_value">%1$d/100</string>
+
+    <!-- City search -->
+    <string name="search_title">Chercher une ville</string>
+    <string name="search_hint">Nom de la ville (ex. Paris)</string>
+    <string name="button_search">Rechercher</string>
+    <string name="quick_paris">Paris</string>
+    <string name="quick_tunis">Tunis</string>
+    <string name="quick_montreal">Montréal</string>
+    <string name="no_city_found">Aucune ville trouvée. Essayez un autre nom.</string>
+    <string name="error_empty_city">Saisissez le nom d\'une ville</string>
+    <string name="error_search">La recherche a échoué</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Villes favorites</string>
+    <string name="favorites_empty">Aucune ville favorite. Ajoutez-en une pour la retrouver ici.</string>
+    <string name="add_favorite">Ajouter une ville</string>
+    <string name="favorite_added">Ville ajoutée aux favoris</string>
+    <string name="favorite_removed">Ville retirée des favoris</string>
+    <string name="already_favorite">Déjà en favori</string>
+
+    <!-- Day detail -->
+    <string name="select_activity">Comparer les activités</string>
+    <string name="detail_temp_max">Max</string>
+    <string name="detail_temp_min">Min</string>
+    <string name="detail_rain">Précipitations</string>
+    <string name="detail_wind">Vent</string>
+    <string name="detail_uv">Indice UV</string>
+    <string name="detail_aqi">Indice de qualité de l\'air</string>
+    <string name="detail_advice">Conseil</string>
+    <string name="add_journal">Ajouter au journal</string>
+    <string name="add_favorite_button">Ajouter aux favoris</string>
+    <string name="journal_added">Sortie ajoutée au journal</string>
+
+    <!-- Journal -->
+    <string name="journal_title">Journal des sorties</string>
+    <string name="journal_empty">Aucune sortie enregistrée. Ouvrez une prévision et ajoutez-la au journal.</string>
+
+    <!-- Errors -->
+    <string name="error_weather">Impossible de charger les données : %1$s</string>
+    <string name="error_no_data">Données indisponibles pour le moment.</string>
+    <string name="loading">Chargement…</string>
+</resources>
