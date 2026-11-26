@@ -54,7 +54,7 @@
     <string name="detail_advice">Conseil</string>
     <string name="add_journal">Ajouter au journal</string>
     <string name="add_favorite_button">Ajouter aux favoris</string>
-    <string name="journal_added">Sortie ajoutée au journal</string>
+    <string name="journal_added">Activité ajoutée au journal</string>
 
     <!-- Journal -->
     <string name="journal_title">Journal des sorties</string>
